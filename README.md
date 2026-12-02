@@ -275,7 +275,7 @@ shape as the Windows metaproj:
 
 The host Python required by `regen-frozen` is
 `/opt/python/cp313-cp313/bin/python3` inside the manylinux_2_28 container
-on Linux, and the `macos-latest` runner's preinstalled `python3` on macOS.
+on Linux, and the `macos-26` runner's preinstalled `python3` on macOS.
 
 ## Building locally
 
@@ -415,7 +415,7 @@ fans out across four platforms:
   come from the `VC.Tools.142.x86.x64` component group.
 - `ubuntu-22.04` inside the `quay.io/pypa/manylinux_2_28_x86_64` container
   — runs `MagPython/build-linux.sh`.
-- `macos-latest` — runs `MagPython/build-macos.sh`.
+- `macos-26` — runs `MagPython/build-macos.sh`.
 
 `fail-fast: false` so a transient failure on one platform doesn't cancel
 the others. `timeout-minutes: 30` per matrix job. Each job uploads its
