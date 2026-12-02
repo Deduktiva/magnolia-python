@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Build MagPython for macOS arm64 (Apple Silicon) on a `macos-15` runner.
+# Build MagPython for macOS arm64 (Apple Silicon) on a `macos-latest` runner.
 # Mirrors MagPython/MagPython.metaproj on Windows and produces
 # MagPython-macos-arm64.zip with the same shape as the Windows artifact:
 #
