@@ -31,7 +31,7 @@ jobs:
             runs-on: ubuntu-24.04
             container: quay.io/pypa/manylinux_2_28_x86_64
           - platform: macos-arm64
-            runs-on: macos-14
+            runs-on: macos-15
     steps:
       - uses: actions/checkout@v7
 
