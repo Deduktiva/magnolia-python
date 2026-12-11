@@ -609,8 +609,8 @@ build_ncurses() {
      # database with `tic`. We pass `--without-progs`, so `tic` isn't
      # built here; install.data then falls back to a system `tic` on
      # PATH. manylinux_2_28's base image carries a compatible
-     # /usr/bin/tic from its ncurses-devel package, but the macos-14
-     # runner doesn't ship a widec-aware tic — install.data fails
+     # /usr/bin/tic from its ncurses-devel package, but the macOS
+     # runners don't ship a widec-aware tic — install.data fails
      # there. We don't ship the terminfo database in the artifact
      # anyway (curses uses the host system's terminfo at runtime),
      # so installing only libs + includes keeps the two platforms on
